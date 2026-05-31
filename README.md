@@ -1,4 +1,4 @@
-# Iris Flower Classification Project
+# Task 2: Iris Flower Classification Project
 
 This project implements an AI classification model using supervised learning to predict flower species based on the Iris dataset. It includes model comparison and interactive testing.
 
@@ -15,24 +15,25 @@ This project implements an AI classification model using supervised learning to 
 - numpy
 - joblib
 
-Install dependencies:
-```bash
-pip install pandas scikit-learn numpy joblib
-```
-
-## How to Run
-### 1. Train and Compare Models
-This script trains the algorithms and lets you test data interactively:
-```bash
-python iris_classification.py
-```
-
-### 2. Standalone Prediction
-Use the saved model to predict a species directly:
-```bash
-python predict_iris.py 5.1 3.5 1.4 0.2
-```
-*(Arguments: SepalLength SepalWidth PetalLength PetalWidth)*
+## Setup & Usage
+1.  Navigate to the project directory:
+    ```bash
+    cd Task-2-MatthewZakari
+    ```
+2.  Install dependencies:
+    ```bash
+    pip install pandas scikit-learn numpy joblib
+    ```
+3.  **Train and Compare Models**:
+    ```bash
+    python3 iris_classification.py
+    ```
+4.  **Standalone Prediction**:
+    Use the saved model to predict a species directly:
+    ```bash
+    python3 predict_iris.py 5.1 3.5 1.4 0.2
+    ```
+    *(Arguments: SepalLength SepalWidth PetalLength PetalWidth)*
 
 ## Model Details
 - **Algorithms**: Random Forest (100 estimators), SVM (linear kernel), KNN (k=5).
